@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <div class="app">
+    <label for="numero1">número 1</label>
+    <input id="input-numero1" type="number"><br>
+    <label for="numero2">número 2</label>
+    <input id="input-numero2" type="number"><br>
+
+    <label for="select-operacion">operación</label>
+    <select name="" id="select-operacion">
+      <option value="sumar">+</option>
+      <option value="restar">-</option>
+      <option value="multiplicar">*</option>
+      <option value="dividir">/</option>
+    </select><br>
+    <button class="boton" onclick="operacion()">calcular</button>
+  
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
